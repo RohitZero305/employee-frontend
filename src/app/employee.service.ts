@@ -16,8 +16,10 @@ export interface Employee {
   providedIn: 'root'
 })
 export class EmployeeService {  
-  private baseUrl = 'https://employee-backend-ms37.onrender.com/api/employees';
+  //Render Varti Deploye ahe
+  //private baseUrl = 'https://employee-backend-ms37.onrender.com/api/employees';
 
+  private baseUrl = 'http://localhost:3325/api/employees';
   constructor(private http: HttpClient) {}
 
   getEmployees(): Observable<Employee[]> {
